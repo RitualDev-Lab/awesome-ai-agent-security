@@ -162,6 +162,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 - [WebSecAuditor](https://github.com/RitualDev-Lab/web-sec-auditor) - AST taint analysis and automated GitHub PR security gate detecting SQL injections, SSRF, and prototype pollution in agent pull requests.
 - [Semgrep](https://github.com/semgrep/semgrep) - Fast, lightweight static analysis tool for finding bugs and enforcing code standards.
 - [Bandit](https://github.com/PyCQA/bandit) - Security linter for Python code.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate for agent-generated code: secret scanning, command firewall, mutation scoring and flaky-test detection.
 
 ---
 
