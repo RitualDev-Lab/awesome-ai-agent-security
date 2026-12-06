@@ -13,6 +13,19 @@
 
 </div>
 
+```bash
+# 1-command hands-on verification: run live AI agent secret-leak & sandbox simulation
+npx -y @ritualdev-lab/agentshield demo
+```
+
+```mermaid
+flowchart LR
+    Prompt["Untrusted Input / Web Content"] --> L1["L1: Prompt DLP & Injection Filter (PromptShield)"]
+    L1 --> L2["L2: Token-Safe Context Index (SkillPrism)"]
+    L2 --> L3["L3: Runtime Sandbox & Secret Redactor (AgentShield)"]
+    L3 --> L4["L4: Wire-Protocol DB Firewall (DBShield)"]
+```
+
 ---
 
 ## 📑 Contents
@@ -179,6 +192,28 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 ## 🎮 Interactive Playgrounds
 
 - [RitualDev Adversarial Playground](https://ritualdev.in/playground) - Live, in-browser interactive terminal to test hostile agent payloads (AWS credential dumps, `/proc/self/environ` reads, ReDoS attacks) and observe real-time zero-leak redaction.
+
+---
+
+## What is AI Agent Security?
+
+**AI agent security** protects autonomous coding and tool-calling agents (Claude Code, Cursor, Windsurf, Devin, LangGraph, CrewAI) against prompt injection, `.env` credential exfiltration, arbitrary shell execution, and destructive database mutations across runtime sandboxes, MCP proxies, and CI/CD gates.
+
+| Defense Layer | Threat Targeted (OWASP LLM Top 10 2025) | Recommended Open-Source Tools |
+| :--- | :--- | :--- |
+| **Browser & Input DLP** | Secret pasting & indirect prompt injection (`LLM01`, `LLM02`) | [PromptShield](https://github.com/RitualDev-Lab/PromptShield), [LLM Guard](https://github.com/protectai/llm-guard), [Rebuff](https://github.com/protectai/rebuff) |
+| **Runtime Shell & Secret Firewall** | `.env` / SSH key leakage & RCE (`LLM02`, `LLM06`) | [AgentShield](https://github.com/RitualDev-Lab/AgentShield), [E2B Sandbox](https://github.com/e2b-dev/e2b), [Firejail](https://github.com/netblue30/firejail) |
+| **Database Wire-Protocol Guardrail** | Unconstrained `DELETE`/`DROP TABLE` & SQL PII exposure (`LLM06`) | [DBShield](https://github.com/RitualDev-Lab/DBShield) |
+| **MCP Server Hardening & Context Budget** | Tool poisoning, schema bloat & excessive privilege (`LLM06`, `LLM10`) | [SkillPrism](https://github.com/RitualDev-Lab/SkillPrism), [mcp-builder-kit](https://github.com/RitualDev-Lab/mcp-builder-kit), [MCPShelf](https://github.com/RitualDev-Lab/MCPShelf) |
+| **Confidential Document Review** | NDA / contract leaks via cloud LLM uploads (`LLM02`) | [FinePrintAI](https://github.com/RitualDev-Lab/FinePrintAI) |
+
+## Frequently Asked Questions (FAQ)
+
+### How do I stop an MCP server or coding agent from leaking `.env` secrets?
+Wrap stdio MCP servers and shell runners with a zero-trust secret firewall (`npx @ritualdev-lab/agentshield mcp-proxy -- <server-cmd>`), enforce OS kernel isolation (`Seatbelt`, `Bubblewrap`, `Landlock`, `AppContainer`), and install git pre-commit hooks before keys reach third-party model APIs.
+
+### What is the biggest security risk when connecting AI agents to production databases?
+Autonomous agents often omit `WHERE` clauses, hallucinate destructive DDL (`DROP TABLE`), or bypass regex SQL checks via prepared statements (`Extended Query` frames). Use a wire-protocol proxy with transaction rollback dry-runs such as `DBShield`.
 
 ---
 
