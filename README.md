@@ -70,6 +70,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 - [nsjail](https://github.com/google/nsjail) - Light-weight process isolation tool using Linux namespaces, cgroups, and seccomp-bpf.
 - [Bubblewrap](https://github.com/containers/bubblewrap) - Unprivileged sandboxing tool for Linux utilizing user namespaces to restrict directory hierarchies.
 - [E2B](https://github.com/e2b-dev/E2B) - Cloud sandboxing platform built for running untrusted AI-generated code in isolated environments.
+- [ScriptKitty](https://github.com/getscriptkitty/scriptkitty-source) - Background service for Linux, Windows and macOS that keeps an old copy of each file before it is deleted or changed, so `sk back 10m` puts back what an AI agent wrecked; no account, no telemetry.
 
 ---
 
