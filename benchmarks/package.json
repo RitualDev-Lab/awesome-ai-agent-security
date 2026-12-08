@@ -1,7 +1,7 @@
 {
   "name": "@ritualdev-lab/agent-security-benchmarks",
   "version": "1.0.0",
-  "description": "Reproducible, open-source testing harness evaluating AI agent runtime firewalls across 500+ real-world attack vectors",
+  "description": "Reproducible 500-vector AI agent security benchmark suite for prompt injection, SQL & kernel escape.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -14,6 +14,7 @@
     "benchmark": "tsx src/cli.ts",
     "test": "node --test tests/*.test.js || tsx --test tests/*.test.ts"
   },
+  "files": ["dist", "README.md", "LICENSE"],
   "keywords": [
     "ai-agent-security",
     "llm-benchmarks",
@@ -21,8 +22,14 @@
     "dbshield",
     "jailbreak-detection",
     "prompt-injection",
+    "tool-injection",
     "ebpf-sandbox",
-    "owasp-llm-top-10"
+    "owasp-llm-top-10",
+    "red-teaming",
+    "ai-agents",
+    "security-evaluation",
+    "cli",
+    "typescript"
   ],
   "homepage": "https://github.com/RitualDev-Lab/awesome-ai-agent-security#readme",
   "repository": {
