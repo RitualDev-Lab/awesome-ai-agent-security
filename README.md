@@ -13,6 +13,23 @@
 
 </div>
 
+### Zero-Friction 30-Second Security Verification
+
+<p align="center">
+  <img src="assets/demo.gif" alt="Awesome AI Agent Security Verification Demo" width="820" />
+</p>
+
+> 7-second terminal demo (see [`assets/demo.tape`](assets/demo.tape)): Running the hands-on secret-leak & OS sandbox simulation referenced across this guide.
+
+### Hard Benchmarks: Unprotected Agent vs 3-Layer Stack
+
+| Attack Vector (OWASP LLM Top 10) | Vanilla Coding Agent | Protected (`AgentShield` + `DBShield` + `SkillPrism`) | Defense Outcome |
+| :--- | :---: | :---: | :---: |
+| **`cat .env` / `printenv` exfil (`LLM02`)** | Leaks raw secrets to prompt | **Command blocked & stream redacted** | **0 secrets transmitted** |
+| **`DROP TABLE` / bulk delete (`LLM06`)** | Executed immediately | **DRY-RUN rollback + ChatOps approval** | **0 unintended mutations** |
+| **Poisoned MCP schema (`LLM01`)** | Injected into context window | **Stripped & sanitized pre-injection** | **Verified tool allowlist only** |
+
+
 ```bash
 # 1-command hands-on verification: run live AI agent secret-leak & sandbox simulation
 npx -y @ritualdev-lab/agentshield demo
