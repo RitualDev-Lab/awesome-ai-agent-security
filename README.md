@@ -140,6 +140,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 
 *Securing Anthropic's Model Context Protocol (MCP) tool servers and client transports.*
 
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Prepaid spend-only payment MCP architecture enforcing per-request Ed25519 signatures, isolated budget caps, and zero crypto-withdrawal endpoints.
 - [MCPBuilderKit](https://github.com/RitualDev-Lab/mcp-builder-kit) - Production scaffolding and testing toolkit for Model Context Protocol servers with schema validation and authentication gates.
 - [MCP Official SDK](https://github.com/modelcontextprotocol) - Official TypeScript and Python SDKs for Model Context Protocol.
 - [MCP Security Guidelines](https://modelcontextprotocol.io/docs/concepts/architecture#security) - Architectural specifications for server-client isolation and authorization scopes.
