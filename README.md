@@ -140,6 +140,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 
 *Securing Anthropic's Model Context Protocol (MCP) tool servers and client transports.*
 
+- [AgentTaint](https://github.com/Marouane2005/AgentTaint) - Apache-2.0 stdio proxy for MCP that traces where a tool call's sensitive arguments (recipient, URL, path, command) came from and returns ALLOW, CONFIRM or BLOCK from a Cedar policy.
 - [MCPBuilderKit](https://github.com/RitualDev-Lab/mcp-builder-kit) - Production scaffolding and testing toolkit for Model Context Protocol servers with schema validation and authentication gates.
 - [MCP Official SDK](https://github.com/modelcontextprotocol) - Official TypeScript and Python SDKs for Model Context Protocol.
 - [MCP Security Guidelines](https://modelcontextprotocol.io/docs/concepts/architecture#security) - Architectural specifications for server-client isolation and authorization scopes.
