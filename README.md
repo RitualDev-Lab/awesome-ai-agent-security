@@ -97,6 +97,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 - [AgentShield](https://github.com/RitualDev-Lab/AgentShield) - Enterprise-grade zero-leak secret defense, Landlock/seccomp kernel sandbox, and pseudo-terminal emulator for autonomous AI coding agents.
 - [poly](https://github.com/RitualDev-Lab/poly) - AI-agent-native polyglot package & task orchestrator enforcing a 24-hour quarantine cooldown firewall, postinstall lifecycle script sandbox, and ~80% token-saving compact JSON output across 60 ecosystems.
 - [gVisor](https://github.com/google/gvisor) - Application kernel written in Go that implements a substantial portion of the Linux system call surface for secure container isolation.
+- [kfuse](https://github.com/sambaram/kfuse) - Single static Go binary enforcing hard USD spend caps, retry-loop breaking, pre-execution tool firewalls, OS kernel sandboxing (Landlock/Seatbelt), and 226 MB/s streaming secret redaction for coding agents.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Minimalist, secure MicroVM hypervisor written in Rust for serverless and agent confinement.
 - [nsjail](https://github.com/google/nsjail) - Light-weight process isolation tool using Linux namespaces, cgroups, and seccomp-bpf.
 - [Bubblewrap](https://github.com/containers/bubblewrap) - Unprivileged sandboxing tool for Linux utilizing user namespaces to restrict directory hierarchies.
