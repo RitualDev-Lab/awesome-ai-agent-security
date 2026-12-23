@@ -158,6 +158,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 - [Llama Guard 3](https://github.com/meta-llama/llama-recipes) - Meta's fine-tuned model for input/output safety classification.
 - [Rebuff](https://github.com/protectai/rebuff) - Multi-layer prompt injection defense incorporating heuristic filtering, LLM detection, and vector canary tokens.
 - [Lakera Guard](https://www.lakera.ai/) - Low-latency API layer defending against prompt injection and jailbreaks.
+- [Beacon Firewall](https://beaconfirewall.com) - Offline prompt-injection firewall for AI agents that checks tool outputs, emails, documents and MCP tool descriptions before the agent acts.
 
 ---
 
