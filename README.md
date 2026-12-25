@@ -146,6 +146,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 - [MCPBuilderKit](https://github.com/RitualDev-Lab/mcp-builder-kit) - Production scaffolding and testing toolkit for Model Context Protocol servers with schema validation and authentication gates.
 - [MCP Official SDK](https://github.com/modelcontextprotocol) - Official TypeScript and Python SDKs for Model Context Protocol.
 - [MCP Security Guidelines](https://modelcontextprotocol.io/docs/concepts/architecture#security) - Architectural specifications for server-client isolation and authorization scopes.
+- [TxGuard](https://github.com/idioma/txguard) - Open-source pre-sign security server for AI agents that simulates unsigned EVM and Solana transactions, tests tokens for honeypots, and checks EIP-712 signatures and x402 payment requests, returning ALLOW, WARN or BLOCK over remote MCP, A2A and HTTP.
 
 ---
 
