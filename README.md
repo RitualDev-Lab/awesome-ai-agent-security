@@ -185,6 +185,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
   > ```
 
 - [AgentBench](https://github.com/THUDM/AgentBench) - Multi-dimensional benchmark evaluating LLMs as autonomous agents across operating system, database, and web environments.
+- [AIGov AgentDojo boundary replay](https://github.com/AIGovDev/aigov-agentdojo) - Replays fixed legitimate and injection-derived banking simulator calls with actual Core authorization, comparing direct and governed execution via simulator state; no live model or official AgentDojo score.
 - [HarmBench](https://github.com/centerforaisafety/HarmBench) - Standardized evaluation framework for automated red teaming of large language models.
 - [Garak](https://github.com/leondz/garak) - LLM vulnerability scanner checking for hallucinations, data leaks, prompt injection, and misinformation.
 - [PyRIT](https://github.com/Azure/PyRIT) - Python Risk Identification Tool for generative AI by Microsoft.
