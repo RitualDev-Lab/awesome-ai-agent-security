@@ -204,6 +204,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 
 ## 🏛️ Regulatory Frameworks & Compliance
 
+- [AI Act and GDPR evidence examples](https://github.com/neomundi-io/ai-act-rgpd) - Worked examples of technical evidence for AI governance documentation.
 - [India DPDP Act 2023 Compliance Controls](https://ritualdev.in/privacy/dpdp) - Data fiduciary obligations, consent architectures, and cross-border transfer boundaries for AI agents.
 - [EU AI Act (Regulation 2024/1689)](https://artificialintelligenceact.eu/) - Risk classification hierarchy for high-risk and general-purpose AI models.
 - [SOC 2 Type II AI Controls](https://ritualdev.in/trust) - Trust services criteria mapped to automated agent execution logs and audit ledgers.
