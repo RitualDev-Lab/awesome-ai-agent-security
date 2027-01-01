@@ -114,6 +114,7 @@ Structured mapping of every [OWASP Top 10 for LLM Applications (2025)](https://o
 - [Detect-Secrets](https://github.com/Yelp/detect-secrets) - An enterprise-friendly tool for finding and preventing secrets in codebases using entropy heuristics.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - High-speed git secret scanner with 800+ detector types and credential live-verification.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Fast, lightweight tool for detecting hardcoded secrets like passwords, API keys, and tokens in repositories.
+- [GUARDS.md](https://github.com/framerslab/guards.md) - Checks coding agent file requests against repository deny rules and redacts secrets from streamed model responses through its SDK.
 
 ---
 
